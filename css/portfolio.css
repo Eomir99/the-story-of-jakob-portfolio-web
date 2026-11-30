@@ -191,3 +191,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .project-learned { margin: 0 0 8px; padding-left: 18px; max-width: 680px; color: #b9b7be; }
 .project-learned li { margin: 0 0 6px; line-height: 1.55; }
 .project-learned li::marker { color: var(--pf-accent); }
+
+/* Experience fits on one screen on shorter laptop displays. */
+@media (min-width: 768px) and (max-height: 820px) {
+  #experience { padding-top: 96px !important; padding-bottom: 32px !important; }
+  #experience .pf-reveal { gap: 24px !important; }
+  #experience .pf-reveal > div:last-child > div > div { padding: 12px 0 !important; }
+}
