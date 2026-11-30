@@ -185,3 +185,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 /* Honest project status tag (cards + project dialog). */
 .pf-status { align-self: flex-start; display: inline-block; padding: 4px 10px; border-radius: 999px; border: 1px solid #3A3D45; font-size: 12px; line-height: 1.4; letter-spacing: .02em; color: #D3D1D6; }
 .project-heading .pf-status { margin-bottom: 14px; }
+
+/* "What I learned" list in the project dialog. */
+.project-learned-title { margin: 22px 0 10px; font-family: Inter, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--pf-accent); }
+.project-learned { margin: 0 0 8px; padding-left: 18px; max-width: 680px; color: #b9b7be; }
+.project-learned li { margin: 0 0 6px; line-height: 1.55; }
+.project-learned li::marker { color: var(--pf-accent); }

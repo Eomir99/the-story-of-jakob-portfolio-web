@@ -103,11 +103,25 @@ function openProject(i, opener) {
   document.querySelector('#project-title').textContent = project.title;
   document.querySelector('#project-kind').textContent = project.kind;
   document.querySelector('#project-status').textContent = project.status;
-  document.querySelector('#project-description').replaceChildren(...project.body.map(text => {
+  const paragraphs = project.body.map(text => {
     const paragraph = document.createElement('p');
     paragraph.textContent = text;
     return paragraph;
-  }));
+  });
+  if (project.learned?.length) {
+    const heading = document.createElement('h3');
+    heading.className = 'project-learned-title';
+    heading.textContent = 'What I learned';
+    const list = document.createElement('ul');
+    list.className = 'project-learned';
+    list.replaceChildren(...project.learned.map(text => {
+      const item = document.createElement('li');
+      item.textContent = text;
+      return item;
+    }));
+    paragraphs.push(heading, list);
+  }
+  document.querySelector('#project-description').replaceChildren(...paragraphs);
   const gallery = document.querySelector('#project-shots');
   gallery.replaceChildren(...project.shots.map((shot, n) => {
     const button = document.createElement('button');
