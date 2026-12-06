@@ -198,3 +198,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
   #experience .pf-reveal { gap: 24px !important; }
   #experience .pf-reveal > div:last-child > div > div { padding: 12px 0 !important; }
 }
+
+/* My Story fits on one screen on shorter laptop displays. */
+@media (min-width: 768px) and (max-height: 820px) {
+  #story { padding-top: 96px !important; padding-bottom: 24px !important; }
+  #story h2 { font-size: clamp(36px, 4vw, 50px) !important; }
+}
