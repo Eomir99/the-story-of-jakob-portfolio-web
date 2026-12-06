@@ -5,7 +5,7 @@ export const PROJECTS = [
     "title": "Roblox Dungeon Crawler",
     "status": "In development · Not released",
     "blurb": "A co-op dungeon crawler built around distinct combat roles and challenging bosses.",
-    "body": ["A cooperative dungeon crawler built around distinct combat roles, challenging boss encounters and progression through increasingly complex dungeons. It is my largest game project so far.", "I designed the game and its systems and directed AI coding tools, which wrote all of the code. My favourite parts are the cinematic system and the talent trees, which are built to interact with armour, levels and future progression."],
+    "body": ["A cooperative dungeon crawler built around distinct combat roles, challenging boss encounters and progression through increasingly complex dungeons. It is my largest game project so far.", "I designed the game and its systems and directed AI coding tools, which wrote all of the code. Key systems include a cinematic system and talent trees built to interact with armor, levels and future progression."],
     "learned": ["How many different systems interact in a real game, and how to keep it optimized", "Planning long term: making systems modular from the start so new content stays compatible", "Taking AI-assisted development from small tools to a complete, working game"],
     "cover": "./assets/portfolio/roblox-class-lineup.webp",
     "shots": [
@@ -61,12 +61,12 @@ export const PROJECTS = [
     "game": true
   },
   {
-    "kind": "Personal planning web app",
+    "kind": "Modular planning app",
     "title": "Day by Day",
     "status": "Personal tool · Not public",
     "blurb": "Exploring how AI and automation can simplify everyday planning.",
-    "body": ["A personal planning app that brings my calendar, meal planning and workouts together in one place.", "Every week, an automated job collects the current supermarket deals. Through a ChatGPT integration, ChatGPT can read those deals, create a meal plan based on them and send it straight back into the app."],
-    "learned": ["How much UI design decides whether an app actually feels useful", "Connecting services: a Cloudflare back end with secure login, GitHub Actions automation and a ChatGPT integration", "Building modular features that can connect to other services, such as iCloud"],
+    "body": ["A modular planning app built around a calendar. Projects, meal planning, workouts and other features are modules that plug into the same hub, so new parts can be added without rebuilding the rest.", "It also connects to outside services. For example, ChatGPT builds weekly meal plans from current supermarket deals and sends them straight back into the app. Calendars and their contents can also be shared with others."],
+    "learned": ["Designing a modular system that can keep growing into a larger ecosystem", "How much UI design decides whether an app actually feels useful", "Connecting services: a Cloudflare back end with secure login, GitHub Actions automation, a ChatGPT integration and iCloud"],
     "cover": "./assets/portfolio/day-by-day-today.webp",
     "shots": [
       {
@@ -93,7 +93,7 @@ export const PROJECTS = [
     "title": "Formation Defense",
     "status": "Early prototype · Not released",
     "blurb": "A strategy prototype built around troop formations, classes and abilities.",
-    "body": ["A strategy prototype built around troop formations, classes and abilities. At its core is an elemental reaction system: elements from different units interact and trigger a tiered set of effects.", "The game is playable but still an early, rough prototype."],
+    "body": ["A strategy prototype built around troop formations, classes and abilities. At its core is an elemental reaction system: elements from different units interact and trigger a tiered set of effects."],
     "learned": ["Designing a complex elemental reaction system with tiered effects", "Building reusable 2D maps with Tiled and making different terrain types connect", "Working with locally hosted AI models and structured multi-agent workflows, including an AI code reviewer"],
     "cover": "./assets/portfolio/formation-battlefield.webp",
     "shots": [
