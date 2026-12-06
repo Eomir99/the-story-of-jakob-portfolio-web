@@ -65,7 +65,7 @@ export const PROJECTS = [
     "title": "Day by Day",
     "status": "Personal tool · Not public",
     "blurb": "Exploring how AI and automation can simplify everyday planning.",
-    "body": ["A modular planning app built around a calendar. Projects, meal planning, workouts and other features are modules that plug into the same hub, so new parts can be added without rebuilding the rest.", "It also connects to outside services. For example, ChatGPT builds weekly meal plans from current supermarket deals and sends them straight back into the app. I’m now adding sharing, so calendars and their contents can be shared with family."],
+    "body": ["A modular planning app built around a calendar. Projects, meal planning, workouts and other features are modules that plug into the same hub, so new parts can be added without rebuilding the rest.", "It also connects to outside services. For example, ChatGPT builds weekly meal plans from current supermarket deals and sends them straight back into the app. Calendars and their contents can also be shared with others."],
     "learned": ["Designing a modular system that can keep growing into a larger ecosystem", "How much UI design decides whether an app actually feels useful", "Connecting services: a Cloudflare back end with secure login, GitHub Actions automation, a ChatGPT integration and iCloud"],
     "cover": "./assets/portfolio/day-by-day-today.webp",
     "shots": [
